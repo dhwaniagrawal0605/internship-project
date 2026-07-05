@@ -1,0 +1,5 @@
+# Task 4: Twitter sentiment analysis
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+wordcloud>=1.6

@@ -1,0 +1,4 @@
+# Task 1: Data processing for CSV/XML datasets
+numpy>=1.26
+pandas>=2.2
+lxml>=5.2
